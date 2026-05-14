@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact - Vyora Dental Clinic</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+
+  <a href="https://wa.me/918866531993" class="whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <header class="header">
+
+    <div class="logo">
+      <i class="fa-solid fa-tooth"></i>
+      Vyora Dental
+    </div>
+
+    <nav class="navbar" id="navbar">
+
+      <a href="index.html">Home</a>
+
+      <a href="about.html">About</a>
+
+      <a href="services.html">Services</a>
+
+      <a href="gallery.html">Gallery</a>
+
+      <a href="doctors.html">Doctors</a>
+
+      <a href="testimonials.html">Testimonials</a>
+
+      <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="menu-btn" id="menu-btn">
+
+      <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+  </header>
+
+  <section class="page-hero">
+
+    <div class="page-content">
+
+      <h1>Contact Us</h1>
+
+      <p>
+        Book your appointment directly on WhatsApp.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="contact-section">
+
+    <form id="whatsappForm" class="contact-form">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="text" id="phone" placeholder="Phone Number" required>
+
+      <select id="service">
+
+        <option>Dental Implants</option>
+
+        <option>Teeth Whitening</option>
+
+        <option>Smile Designing</option>
+
+        <option>Root Canal</option>
+
+      </select>
+
+      <textarea id="message" placeholder="Your Message"></textarea>
+
+      <button type="submit" class="btn">
+
+        Send On WhatsApp
+
+      </button>
+
+    </form>
+
+  </section>
+
+  <footer class="footer">
+
+    <div class="footer-bottom">
+
+      © 2025 Vyora Dental Clinic. All Rights Reserved.
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+  <script>
+
+    document.getElementById("whatsappForm").addEventListener("submit", function (e) {
+
+      e.preventDefault();
+
+      let name = document.getElementById("name").value;
+
+      let phone = document.getElementById("phone").value;
+
+      let service = document.getElementById("service").value;
+
+      let message = document.getElementById("message").value;
+
+      let url =
+        `https://wa.me/918866531993?text=
+Name:%20${name}%0A
+Phone:%20${phone}%0A
+Service:%20${service}%0A
+Message:%20${message}`;
+
+      window.open(url, "_blank");
+
+    });
+
+  </script>
+
+</body>
+
+</html>
